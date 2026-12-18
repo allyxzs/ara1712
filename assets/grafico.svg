@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="346" viewBox="0 0 760 346">
+<rect width="760" height="346" rx="18" fill="#141005"/>
+<text x="28" y="38" font-family="sans-serif" font-size="20" font-weight="bold" fill="#fbbf24">ARA 1712 — Estimated 1RM progress (kg)</text>
+<text x="28" y="60" font-family="sans-serif" font-size="12" fill="#d6c9a8">first session (dim) vs latest session (amber) · Epley estimate</text>
+<text x="28" y="98" font-family="sans-serif" font-size="13" fill="#fff7e0">Deadlift</text>
+<rect x="190" y="84" width="387" height="12" rx="6" fill="#6b5518"/>
+<rect x="190" y="100" width="430" height="12" rx="6" fill="#fbbf24"/>
+<text x="628" y="111" font-family="sans-serif" font-size="12" fill="#fbbf24">176.0 kg (+10.9%)</text>
+<text x="28" y="162" font-family="sans-serif" font-size="13" fill="#fff7e0">Squat</text>
+<rect x="190" y="148" width="285" height="12" rx="6" fill="#6b5518"/>
+<rect x="190" y="164" width="313" height="12" rx="6" fill="#fbbf24"/>
+<text x="511" y="175" font-family="sans-serif" font-size="12" fill="#fbbf24">128.3 kg (+10.0%)</text>
+<text x="28" y="226" font-family="sans-serif" font-size="13" fill="#fff7e0">Bench Press</text>
+<rect x="190" y="212" width="205" height="12" rx="6" fill="#6b5518"/>
+<rect x="190" y="228" width="213" height="12" rx="6" fill="#fbbf24"/>
+<text x="411" y="239" font-family="sans-serif" font-size="12" fill="#fbbf24">87.5 kg (+4.2%)</text>
+<text x="28" y="290" font-family="sans-serif" font-size="13" fill="#fff7e0">Overhead Press</text>
+<rect x="190" y="276" width="131" height="12" rx="6" fill="#6b5518"/>
+<rect x="190" y="292" width="142" height="12" rx="6" fill="#fbbf24"/>
+<text x="340" y="303" font-family="sans-serif" font-size="12" fill="#fbbf24">58.3 kg (+8.0%)</text>
+</svg>
